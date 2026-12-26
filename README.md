@@ -7,8 +7,9 @@ connection.
 
 It needs macOS 12 or later, on Apple silicon or Intel.
 
-The first release is not out yet. When it is, you will find it under
-[Releases](https://github.com/usetuff/tuff-solo/releases), and the app will
-update itself from here. This repository holds builds only.
+Get the latest build under
+[Releases](https://github.com/usetuff/tuff-solo/releases/latest). It is an
+early version. This repository holds builds only. The app updates itself from
+here.
 
 Working with a team? See [usetuff.com](https://usetuff.com).
